@@ -1,0 +1,67 @@
+# Default Attorney Reporting Overview
+
+Attorneys may integrate with Fannie Mae's Default Attorney Reporting (DAR) system via:
+
+- Web UI drag-and-drop
+- sFTP delivery
+- Web UI data entry
+
+# Endpoints
+
+|Environment|Purpose|URI|
+|-|-|-|
+|UAT|User acceptance and systems integration testing.|[uatfannie.quandis.io](https://uatfannie.quandis.io)|
+|PROD|Production environment|[fannie.quandis.io](https://fannie.quandis.io)|
+|sFTP|Both UAT and PROD sFTP file delivery.|sftpfannie.quandis.io|
+
+# Getting a user account
+
+Contact the DAR team at Fannie Mae to have an account provisioned. User names based on email addresses are recommended (e.g. `jane.doe@mylawfirm.com`). If the user account will be used via automation, an account like `uat.integration@lawfirm.com` is recommended.
+
+# Drag-and-drop Uploads
+
+The DAR system is configured to support the former DMRS data files. To upload such files via the web site:
+
+- Login into the DAR site
+- Navigate to Landing Pages > Default Reporting
+- Click in the Import File tab
+- Drag and drop an Events file onto the area that says 'Drag and Drop DR Legacy Events'
+
+![image](https://user-images.githubusercontent.com/1129020/158607469-31f0c0cb-7c2c-46d6-b26c-4528980f3fed.png)
+
+Once a file is dropped, it will be queued for import. Imports may take a few minutes to execute, but should generally complete within a few minutes.  Once complete, you can see detailed results by clicking on the Import File hyperlink in the detail panel.
+
+# sFTP Uploads
+
+To deliver data to DAR via sFTP, you must:
+
+- Get a user account, and
+- Contact [fannie.support@quandis.com](mailto:fannie.support@quandis.com) to initiate the following steps:
+  - a UAT account similar to `uat.integrations@somelawfirm.com` will be created on the sFTP server
+  - a PROD account similar to `integrations@somelawfirm.com` will be created on the sFTP server 
+  - for each account, a 2048-bit SSH key pair must be generated
+    - your IT team should create the SSH key pair, and provide DAR with the SSH public key
+    - your IT team should use the SSH private key to authenticate
+    - if needed, Quandis can create the SSH key pair for you, but you must keep the private key secure. 
+Quandis' security policies prohibit retaining private keys generated on your behalf.
+
+> The sFTP site server is an [AWS Transfer server](https://aws.amazon.com/aws-transfer-family/). It accepts connections via port 22, and requires an SSH key to connect.
+
+Once you've established an sFTP account, you may upload the same DR Legacy Events files to the sFTP site. DR Legacy events files must:
+
+- be an Excel `xlsx` spreadsheet, or delimited text file
+- include the name `Events`
+
+Allowed file name would include:
+
+- events.xlsx
+- mylawfirm.events.xlsx
+- mylawfirm.events.2022-04-01.csv
+
+Invalid file names would include:
+
+- mylawfirm.xlsx (no 'Events' in the file name)
+- mylawfirm.events.xls (not an Excel .xlsx format)
+
+The DAR system will monitor for such files, and automatically queue them for import, removing them from the sFTP site once they have been queued for import.
+
