@@ -1,4 +1,4 @@
-# Default Attorney Reporting Overview
+# Overview
 
 Attorneys may integrate with Fannie Mae's Default Attorney Reporting (DAR) system via:
 
