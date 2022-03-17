@@ -16,13 +16,16 @@ Attorneys may integrate with Fannie Mae's Default Reporting Application (DRA) sy
 
 # Getting a user account
 
-Contact the DAR team at Fannie Mae to have an account provisioned. User names based on email addresses are recommended (e.g. `jane.doe@mylawfirm.com`). If the user account will be used via automation, an account like `uat.integration@lawfirm.com` is recommended.
+> For UAT access, please contact [fannie.support@quandis.com](mailto:fannie.support@quandis.com).
+
+If your organization already has a P360 account with Fannie Mae, you should be able to use the same credentials for DRA.  
+If you do not have an existing P360 account, contact the [DRA team](mailto:dra_support@fanniemae.com) at Fannie Mae to have an account provisioned. User names based on email addresses are recommended (e.g. `jane.doe@mylawfirm.com`). If the user account will be used via automation, an account like `uat.integration@lawfirm.com` is recommended.
 
 # Drag-and-drop Uploads
 
-The DAR system is configured to support the former DMRS data files. To upload such files via the web site:
+The DRA system is configured to support the former DMRS data files. To upload such files via the web site:
 
-- Login into the DAR site
+- Login into the DRA site
 - Navigate to Landing Pages > Default Reporting
 - Click in the Import File tab
 - Drag and drop an Events file onto the area that says 'Drag and Drop DR Legacy Events'
@@ -33,14 +36,14 @@ Once a file is dropped, it will be queued for import. Imports may take a few min
 
 # sFTP Uploads
 
-To deliver data to DAR via sFTP, you must:
+To deliver data to DRA via sFTP, you must:
 
 - Get a user account, and
 - Contact [fannie.support@quandis.com](mailto:fannie.support@quandis.com) to initiate the following steps:
   - a UAT account similar to `uat.integrations@somelawfirm.com` will be created on the sFTP server
   - a PROD account similar to `integrations@somelawfirm.com` will be created on the sFTP server 
   - for each account, a 2048-bit SSH key pair must be generated
-    - your IT team should create the SSH key pair, and provide DAR with the SSH public key
+    - your IT team should create the SSH key pair, and provide DRA with the SSH public key
     - your IT team should use the SSH private key to authenticate
     - if needed, Quandis can create the SSH key pair for you, but you must keep the private key secure. 
 Quandis' security policies prohibit retaining private keys generated on your behalf.
@@ -63,7 +66,7 @@ Invalid file names would include:
 - mylawfirm.xlsx (no 'Events' in the file name)
 - mylawfirm.events.xls (not an Excel .xlsx format)
 
-The DAR system will monitor for such files, and automatically queue them for import, removing them from the sFTP site once they have been queued for import.
+The DRA system will monitor for such files, and automatically queue them for import, removing them from the sFTP site once they have been queued for import.
 
 # API Integration
 
@@ -97,5 +100,5 @@ EVENT,P001749,E0130,Foreclosure Referral Package received by Attorney,SS00005,P0
 
 ## Postman Collection
 
-To test API integration via Postman, take a [look at our sample](https://github.com/quandis/fanniemae/blob/main/postman.dar.json).
+To test API integration via Postman, take a [look at our sample](https://github.com/quandis/fanniemae/blob/main/postman.dra.json).
 
