@@ -1,6 +1,6 @@
 # Overview
 
-Attorneys may integrate with Fannie Mae's Default Attorney Reporting (DAR) system via:
+Attorneys may integrate with Fannie Mae's Default Reporting Application (DRA) system via:
 
 - Web UI drag-and-drop
 - sFTP delivery
