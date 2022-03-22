@@ -98,6 +98,248 @@ EVENT,P001749,E0130,Foreclosure Referral Package received by Attorney,SS00005,P0
 
 > The full DMRS file format is supported, but the `HEADER` and `FOOTER` rows are now optional. This example skips those rows for brevity.
 
+
+## DR Legacy Events XML Submission
+
+Pattern:
+
+```xml
+POST https://uatfannie.quandis.io/api/import/legacyevents?PreTransform_FileName={FileName}
+Content-type: text/plain; charset=UTF-8
+
+<Content>
+    <Body>
+        <RecordType>EVENT</RecordType>
+        <ProviderCode>P000044</ProviderCode>
+        <BusinessEventCode>E0290</BusinessEventCode>
+        <BusinessEventName/>
+        <SourceSystemCode>SS00005</SourceSystemCode>
+        <ServicerCode>P002886</ServicerCode>
+        <ServicerName>ServicerName</ServicerName>
+        <ServicerLoanNumberID>0659442065</ServicerLoanNumberID>
+        <EventActualDate>2022-03-07T00:00:00</EventActualDate>
+        <EventCreatedDate>2022-03-07T00:00:00</EventCreatedDate>
+        <EventRecordedDate>2022-03-07T00:00:00</EventRecordedDate>
+        <EventProcessID/>
+        <ProcessorID>99999</ProcessorID>
+        <ProcessorName>ProcessorName</ProcessorName>
+        <DelayTypeCode/>
+        <SubservicerCode/>
+        <SubservicerName>SubservicerName</SubservicerName>
+        <InvestorCode>P000001</InvestorCode>
+        <InvestorName>Fannie Mae</InvestorName>
+        <InvestorLoanNumberID/>
+        <InvestorServicerID/>
+        <DelayActualStartDate/>
+        <DelayProjectedEndDate/>
+        <DelayEndReasonCode/>
+        <DelayDetails/>
+        <PrimaryBorrowerLastName/>
+        <PrimaryBorrowerFirstName/>
+        <SecondaryBorrowerLastName/>
+        <SecondaryBorrowerFirstName/>
+        <PropertyAddressANSIStateCode>LA</PropertyAddressANSIStateCode>
+        <PropertyCountyANSICode/>
+        <PropertyCountryISOCode/>
+        <PropertyPrimaryResidenceIndicator/>
+        <DwellingResidenceType/>
+        <OriginalMortgageAmount/>
+        <UnpaidPrincipalBalanceAmount/>
+        <OldestUnpaidInstallmentDate/>
+        <LoanOriginationClosingDate/>
+        <LitigationIndicator/>
+        <LienPriorityType/>
+        <MortgageType/>
+        <MortgageFinanceType/>
+        <LoanMilitaryProtectionStatusIndicator/>
+        <ServicingPortfolioPoolCertID/>
+        <ServicingPortfolioPoolCertIssueDate/>
+        <FICOScoreVL/>
+        <GuarantorCode/>
+        <GuarantorLoanNumberID/>
+        <MIInsurerCode/>
+        <MIPayerType/>
+        <InsurerMICertID/>
+        <InsurerMICertDate>1900-01-01</InsurerMICertDate>
+        <AssignedFCAttorneyCode>P000044</AssignedFCAttorneyCode>
+        <FCAttorneyFileID>19-1209</FCAttorneyFileID>
+        <FCMethodType>Judicial</FCMethodType>
+        <PropertyCurrentOccupancyType/>
+        <FCSaleResultType/>
+        <FCSaleScheduledDate/>
+        <FCSaleRescissionReasonCode/>
+        <LegalProcessServiceMethodType/>
+        <FCJudgmentType/>
+        <PursueDeficiencyIndicator/>
+        <RestartIndicator/>
+        <FCSaleChangedReasonCode/>
+        <PreSaleBorrowerRightToCureEndDate/>
+        <JudgmentAmount/>
+        <InStateServiceIndicator>1</InStateServiceIndicator>
+        <FCStatusType/>
+        <FCFileClosedReasonType/>
+        <FCSaleBidAmount/>
+        <PropertyInspectionTypeCode/>
+        <RedemptionPeriodProjectedEndDate/>
+        <FinalLawDate/>
+        <BKStatusIndicator>1</BKStatusIndicator>
+        <AssignedBKAttorneyCode>P000044</AssignedBKAttorneyCode>
+        <BKBorrowerIntentToSurrenderPropertyIndicator/>
+        <BKCaseNumberID>16-10899</BKCaseNumberID>
+        <BKChapterTypeCode>Chapter13</BKChapterTypeCode>
+        <BKDistrictCode/>
+        <BKDistrictName>BKDistrictName</BKDistrictName>
+        <BKFilerType/>
+        <BKFilingDate/>
+        <BKFilingLastPaidInstallmentDate/>
+        <BKFilingANSIStateCode>LA</BKFilingANSIStateCode>
+        <BKPostPetitionPlanDate/>
+        <BKReferralType>NotListed</BKReferralType>
+        <BKPlanAmendedType/>
+        <BKPOCBarDate/>
+        <BKPostPetitionPaymentAmount/>
+        <BKPostPetitionPaymentDueDate/>
+        <PropertyValuationMethodType/>
+        <PropertyValuationAmount/>
+        <PropertyValuationDate/>
+        <PaymentChangeNoticeReasonType/>
+        <MFRRequestedReasonType/>
+        <FilingDispositionType/>
+        <TrusteePayAllIndicator/>
+        <CramDownIndicator/>
+        <CramDownAmount/>
+        <PropertyValueAsAssetIndicator/>
+        <PropertySalePriceAmount/>
+        <LoanDelinquencyEventType/>
+        <ServicingTransferorCode/>
+        <ServicingTransferorName/>
+        <ServicingTransfereeCode/>
+        <ServicingTransfereeName/>
+        <PropertyCountyANSIName/>
+        <AssignedFCAttorneyName>Acme Law</AssignedFCAttorneyName>
+        <AssignedBKAttorneyName>Acme Law</AssignedBKAttorneyName>
+        <DocumentTypeCode/>
+    </Body>
+    <Body>
+        <RecordType>EVENT</RecordType>
+        <ProviderCode>P000044</ProviderCode>
+        <BusinessEventCode>E0290</BusinessEventCode>
+        <BusinessEventName/>
+        <SourceSystemCode>SS00005</SourceSystemCode>
+        <ServicerCode>P002886</ServicerCode>
+        <ServicerName>ServicerName</ServicerName>
+        <ServicerLoanNumberID>0630173250</ServicerLoanNumberID>
+        <EventActualDate>2022-03-07T00:00:00</EventActualDate>
+        <EventCreatedDate>2022-03-07T00:00:00</EventCreatedDate>
+        <EventRecordedDate>2022-03-07T00:00:00</EventRecordedDate>
+        <EventProcessID/>
+        <ProcessorID>99999</ProcessorID>
+        <ProcessorName>ProcessorName</ProcessorName>
+        <DelayTypeCode/>
+        <SubservicerCode/>
+        <SubservicerName>SubservicerName</SubservicerName>
+        <InvestorCode>P000001</InvestorCode>
+        <InvestorName>Fannie Mae</InvestorName>
+        <InvestorLoanNumberID/>
+        <InvestorServicerID/>
+        <DelayActualStartDate/>
+        <DelayProjectedEndDate/>
+        <DelayEndReasonCode/>
+        <DelayDetails/>
+        <PrimaryBorrowerLastName/>
+        <PrimaryBorrowerFirstName/>
+        <SecondaryBorrowerLastName/>
+        <SecondaryBorrowerFirstName/>
+        <PropertyAddressANSIStateCode>LA</PropertyAddressANSIStateCode>
+        <PropertyCountyANSICode/>
+        <PropertyCountryISOCode/>
+        <PropertyPrimaryResidenceIndicator/>
+        <DwellingResidenceType/>
+        <OriginalMortgageAmount/>
+        <UnpaidPrincipalBalanceAmount/>
+        <OldestUnpaidInstallmentDate/>
+        <LoanOriginationClosingDate/>
+        <LitigationIndicator/>
+        <LienPriorityType/>
+        <MortgageType/>
+        <MortgageFinanceType/>
+        <LoanMilitaryProtectionStatusIndicator/>
+        <ServicingPortfolioPoolCertID/>
+        <ServicingPortfolioPoolCertIssueDate/>
+        <FICOScoreVL/>
+        <GuarantorCode/>
+        <GuarantorLoanNumberID/>
+        <MIInsurerCode/>
+        <MIPayerType/>
+        <InsurerMICertID/>
+        <InsurerMICertDate>1900-01-01</InsurerMICertDate>
+        <AssignedFCAttorneyCode>P000044</AssignedFCAttorneyCode>
+        <FCAttorneyFileID>20-0352</FCAttorneyFileID>
+        <FCMethodType>Judicial</FCMethodType>
+        <PropertyCurrentOccupancyType/>
+        <FCSaleResultType/>
+        <FCSaleScheduledDate/>
+        <FCSaleRescissionReasonCode/>
+        <LegalProcessServiceMethodType/>
+        <FCJudgmentType/>
+        <PursueDeficiencyIndicator/>
+        <RestartIndicator/>
+        <FCSaleChangedReasonCode/>
+        <PreSaleBorrowerRightToCureEndDate/>
+        <JudgmentAmount/>
+        <InStateServiceIndicator>1</InStateServiceIndicator>
+        <FCStatusType/>
+        <FCFileClosedReasonType/>
+        <FCSaleBidAmount/>
+        <PropertyInspectionTypeCode/>
+        <RedemptionPeriodProjectedEndDate/>
+        <FinalLawDate/>
+        <BKStatusIndicator>1</BKStatusIndicator>
+        <AssignedBKAttorneyCode>P000044</AssignedBKAttorneyCode>
+        <BKBorrowerIntentToSurrenderPropertyIndicator/>
+        <BKCaseNumberID>20-10123</BKCaseNumberID>
+        <BKChapterTypeCode>Chapter13</BKChapterTypeCode>
+        <BKDistrictCode/>
+        <BKDistrictName>BKDistrictName</BKDistrictName>
+        <BKFilerType/>
+        <BKFilingDate/>
+        <BKFilingLastPaidInstallmentDate/>
+        <BKFilingANSIStateCode>LA</BKFilingANSIStateCode>
+        <BKPostPetitionPlanDate/>
+        <BKReferralType>MotionForRelief</BKReferralType>
+        <BKPlanAmendedType/>
+        <BKPOCBarDate/>
+        <BKPostPetitionPaymentAmount/>
+        <BKPostPetitionPaymentDueDate/>
+        <PropertyValuationMethodType/>
+        <PropertyValuationAmount/>
+        <PropertyValuationDate/>
+        <PaymentChangeNoticeReasonType/>
+        <MFRRequestedReasonType/>
+        <FilingDispositionType/>
+        <TrusteePayAllIndicator/>
+        <CramDownIndicator/>
+        <CramDownAmount/>
+        <PropertyValueAsAssetIndicator/>
+        <PropertySalePriceAmount/>
+        <LoanDelinquencyEventType/>
+        <ServicingTransferorCode/>
+        <ServicingTransferorName/>
+        <ServicingTransfereeCode/>
+        <ServicingTransfereeName/>
+        <PropertyCountyANSIName/>
+        <AssignedFCAttorneyName>Acme Law</AssignedFCAttorneyName>
+        <AssignedBKAttorneyName>Acme Law</AssignedBKAttorneyName>
+        <DocumentTypeCode/>
+    </Body>
+</Content>
+```
+
+> Do not include DMRS `Header` or `Footer` nodes. 
+> The `<Content>` and `<Body>` node names don't matter, but the element names inside the `<Body>` nodes must exactly match the DMRS specification.
+> Empty or `NULL` values should be included in the XML, as demonstrated in the above example.
+
+
 ## Postman Collection
 
 To test API integration via Postman, take a [look at our sample](https://github.com/quandis/fanniemae/blob/main/postman.dra.json).
