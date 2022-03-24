@@ -23,7 +23,7 @@ If you do not have an existing P360 account, contact the [DRA team](mailto:dra_s
 
 # Drag-and-drop Uploads
 
-The DRA system is configured to support the former DMRS data files. To upload such files via the web site:
+The DRA system is configured to support the legacy Fannie Mae data files. To upload such files via the web site:
 
 - Login into the DRA site
 - Navigate to Landing Pages > Default Reporting
@@ -79,7 +79,7 @@ Once you have credentials, you can POST data to trigger QBO import routines.
 
 ## DR Legacy Event Imports
 
-To import data structured for Fannie Mae's older DMRS system, the endpoint is:
+To import data structured for Fannie Mae's legacy system, the endpoint is:
 
 `/api/import/legacyevents`
 
@@ -96,7 +96,7 @@ Content-type: text/plain; charset=UTF-8
 EVENT,P001749,E0130,Foreclosure Referral Package received by Attorney,SS00005,P002886,Nationstar Mortgage LLC,660790361,2022-01-18T10:34:54,2022-01-18T10:34:54,2022-01-18T10:34:54,FA52853117,FIRMWARE,,,,,P000001,Fannie Mae,1665557617,,,,,,,,,,FL,,,,,,,,,,,,,,,,,,,,,,,P001749,22-003316,Judicial,Unknown,,,,,,,,,,,,Active,,,,,, ,, ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Acme and Sons, PLLC"
 ```
 
-> The full DMRS file format is supported, but the `HEADER` and `FOOTER` rows are now optional. This example skips those rows for brevity.
+> The full legacy file format is supported, but the `HEADER` and `FOOTER` rows are now optional. This example skips those rows for brevity.
 
 
 ## DR Legacy Events XML Submission
@@ -223,8 +223,8 @@ Content-type: text/plain; charset=UTF-8
 </Content>
 ```
 
-> Do not include DMRS `Header` or `Footer` nodes. 
-> The `<Content>` and `<Body>` node names don't matter, but the element names inside the `<Body>` nodes must exactly match the DMRS specification.
+> Do not include legacy `Header` or `Footer` nodes. 
+> The `<Content>` and `<Body>` node names don't matter, but the element names inside the `<Body>` nodes must exactly match the legacy specification.
 > Empty or `NULL` values should be included in the XML, as demonstrated in the above example.
 
 
