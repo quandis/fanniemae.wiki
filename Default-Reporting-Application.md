@@ -23,7 +23,7 @@ If you do not have an existing P360 account, contact the [DRA team](mailto:dra_s
 
 # Drag-and-drop Uploads
 
-The DRA system is configured to support the legacy Fannie Mae data files. To upload such files via the web site:
+The DRA system is configured to support the [legacy Fannie Mae default reporting data files](https://github.com/quandis/fanniemae/blob/main/legacy.events.ini). To upload such files via the web site:
 
 - Login into the DRA site
 - Navigate to Landing Pages > Default Reporting
