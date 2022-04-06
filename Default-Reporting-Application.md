@@ -237,11 +237,21 @@ To test API integration via Postman, take a [look at our sample](https://github.
 
 # Frequently Asked Questions
 
-## How often can we submit data
+## How often can we submit data?
 
-You may submit data as often as you wish. If you wish to trigger delivery of 1 event per file, that's perfectly fine.
+You may submit data as often as you wish. If you wish to trigger delivery of 1 event per file, that's perfectly fine. 
+The data is processed in near-real-time.
 
-## How do we identify a firm with the file
+## Must our file names be unique?
+
+Unique file names are recommended, but not required.  Use any naming scheme that makes sense to your organization, as long as it complies with the naming requirements described above. Including a date time stamp or other unique identifier that makes sense to your organization is recommended.
+
+## How do I know if my upload worked?
+
+You will see your upload file from the DRA Landing Page, and may drill down to see a log of any issues associated with the file.
+If you would like API access to fetch such logging information automatically, contact fannie.support@quandis.com.
+
+## How do we identify a firm with the file?
 
 The user account you use to deliver data (via sFTP, API, or GUI) is bound to an Organization (lawfirm). 
 Since DRA knows the user that submitted the files, we know which firm submitted the data.
