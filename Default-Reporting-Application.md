@@ -52,21 +52,24 @@ Quandis' security policies prohibit retaining private keys generated on your beh
 
 Once you've established an sFTP account, you may upload the same DR Legacy Events files to the sFTP site. DR Legacy events files must:
 
-- be an Excel `xlsx` spreadsheet, or delimited text file
+- be an Excel `xlsx` spreadsheet, or delimited text file (.csv or .txt)
 - include the name `Events`
 
-Allowed file name would include:
+Valid file names would include:
 
 - events.xlsx
 - mylawfirm.events.xlsx
 - mylawfirm.events.2022-04-01.csv
+- LP02-Events_P02.03.1.txt
 
 Invalid file names would include:
 
 - mylawfirm.xlsx (no 'Events' in the file name)
-- mylawfirm.events.xls (not an Excel .xlsx format)
+- mylawfirm.events.xls (not an Excel `.xlsx` format)
 
 The DRA system will monitor for such files, and automatically queue them for import, removing them from the sFTP site once they have been queued for import.
+
+> For delimited files, we will auto-detect the delimiter. As long as the file name ends with `.csv` or `.txt`, we will process it expecting a delimited file.
 
 # API Integration
 
@@ -232,3 +235,15 @@ Content-type: text/plain; charset=UTF-8
 
 To test API integration via Postman, take a [look at our sample](https://github.com/quandis/fanniemae/blob/main/postman.dra.json).
 
+# Frequently Asked Questions
+
+## How often can we submit data
+
+You may submit data as often as you wish. If you wish to trigger delivery of 1 event per file, that's perfectly fine.
+
+## How do we identify a firm with the file
+
+The user account you use to deliver data (via sFTP, API, or GUI) is bound to an Organization (lawfirm). 
+Since DRA knows the user that submitted the files, we know which firm submitted the data.
+Note that each sFTP account gets it's own 'home directory', so different firms cannot see each others data, 
+thus there's no risk of accidentally overwriting data from other users.
