@@ -15,3 +15,11 @@ The following modules are in use by the DRA application:
 |Fannie Loan Sync|Imports Fannie Mae loan files on a monthly based into the `import.FannieLoan` table. Used by the DR Legacy Events import to insert rows into the `Loan` table. The data files for this import are provided by Fannie Mae via sFTP.|
 |DR Legacy Events|Imports a legacy events file into QBO.|
 
+## Subscriptions
+
+The QBO `ObjectSubscription` module is used to tag QBO records with unique keys from other systems. Current in use include:
+
+|Module|Prefix|Subscription|
+|-|-|-|
+|Organization|defaultreporting.fnma.com-Provider-|Maps legacy P-codes to Organization records.|
+|Organization|defaultreporting.fnma.com-Mornet-|Maps Fannie Mae Mornet codes to Organization records.|
