@@ -1,0 +1,17 @@
+## Modules
+
+The following modules are in use by the DRA application:
+
+|Module|Description|
+|-|-|
+|Loan|Fannie loans that are actively referred to by DRA. When a DRA event file is imported, if it references a Fannie Loan number that is not in the Loan table, it is inserted from the `import.FannieLoan` table.|
+|Process|Unique Foreclosure and Bankruptcy records received from attorneys are represented by a `Process` and corresponding `Foreclosure` or `Bankruptcy` row.  Tasks (Events) associated with these processes are bound to the `Foreclosure` or `Bankruptcy` accordingly.|
+|Task|Also referred to as Events, tasks represent Foreclosure events, Bankruptcy events, or Delay events. Foreclosure task are bound to a `Foreclosure`, Bankruptcy tasks are bound to a `Bankruptcy`, and Delays tasks are bound to a `Loan`.|
+
+## Import File Templates
+
+|Template|Description|
+|-|-|
+|Fannie Loan Sync|Imports Fannie Mae loan files on a monthly based into the `import.FannieLoan` table. Used by the DR Legacy Events import to insert rows into the `Loan` table. The data files for this import are provided by Fannie Mae via sFTP.|
+|DR Legacy Events|Imports a legacy events file into QBO.|
+
