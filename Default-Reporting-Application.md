@@ -2,9 +2,10 @@
 
 Attorneys may integrate with Fannie Mae's Default Reporting Application (DRA) system via:
 
-- Web UI drag-and-drop
-- sFTP delivery
-- Web UI data entry
+- Web UI drag-and-drop of data files
+- sFTP delivery of data files
+- API submission of data files
+- Web UI data entry of individual events
 
 # Endpoints
 
