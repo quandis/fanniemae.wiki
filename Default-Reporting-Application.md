@@ -43,11 +43,15 @@ To deliver data to DRA via sFTP, you must:
 - Contact [fannie.support@quandis.com](mailto:fannie.support@quandis.com) to initiate the following steps:
   - a UAT account similar to `uat.integrations@somelawfirm.com` will be created on the sFTP server
   - a PROD account similar to `integrations@somelawfirm.com` will be created on the sFTP server 
-  - for each account, a 2048-bit SSH key pair must be generated
+  - for each account, either a password must be issued OR a 2048-bit SSH key pair must be generated
     - your IT team should create the SSH key pair, and provide DRA with the SSH public key
     - your IT team should use the SSH private key to authenticate
-    - if needed, Quandis can create the SSH key pair for you, but you must keep the private key secure. 
-Quandis' security policies prohibit retaining private keys generated on your behalf.
+    - if you prefer a password, Quandis will generate the password for you
+    - please provide the IP Addresses ranges (CIDRs) that you will need to access the sFTP site from. For eamples:
+      - 206.48.103.45/32, 209.102.42.0/32
+      - you can (and should!) verify your CIDRs [here](https://ipduh.com/ip/cidr/).
+
+> Quandis' security policies prohibit retaining private keys generated on your behalf.
 
 > The sFTP site server is an [AWS Transfer server](https://aws.amazon.com/aws-transfer-family/). It accepts connections via port 22, and requires an SSH key to connect.
 
