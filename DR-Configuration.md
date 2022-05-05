@@ -4,9 +4,17 @@ The following modules are in use by the DRA application:
 
 |Module|Description|
 |-|-|
+|Property|Store base information for a property. Parent of a Loan.|
 |Loan|Fannie loans that are actively referred to by DRA. When a DRA event file is imported, if it references a Fannie Loan number that is not in the Loan table, it is inserted from the `import.FannieLoan` table.|
 |Process|Unique Foreclosure and Bankruptcy records received from attorneys are represented by a `Process` and corresponding `Foreclosure` or `Bankruptcy` row.  Tasks (Events) associated with these processes are bound to the `Foreclosure` or `Bankruptcy` accordingly.|
 |Task|Also referred to as Events, tasks represent Foreclosure events, Bankruptcy events, or Delay events. Foreclosure task are bound to a `Foreclosure`, Bankruptcy tasks are bound to a `Bankruptcy`, and Delays tasks are bound to a `Loan`.|
+|Message|Used for global messages.|
+|Organization|Used to store servicer and attorney organizational information.|
+|Contact|Based table for Organization.|
+|**Template Tabless**|_Dictate the behavior of instance table rows._|
+|ProcessTemplate|Defines the behavior of a Process.|
+|TaskTemplate|Defines the behavior of a Task.|
+|MessageTemplate|Defines the behavior of a Message.|
 
 ## Import File Templates
 
