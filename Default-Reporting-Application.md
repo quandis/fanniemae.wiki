@@ -17,10 +17,21 @@ Attorneys may integrate with Fannie Mae's Default Reporting Application (DRA) sy
 
 # Getting a user account
 
-> For UAT access, please contact [fannie.support@quandis.com](mailto:fannie.support@quandis.com).
-
 If your organization already has a P360 account with Fannie Mae, you should be able to use the same credentials for DRA.  
 If you do not have an existing P360 account, contact the [DRA team](mailto:dra_support@fanniemae.com) at Fannie Mae to have an account provisioned. User names used with P360 accounts will be used with DRA.  If the user account will be used via automation, an account like `uat.integration@lawfirm.com` is recommended.
+
+Please send the following information to dra_support@fanniemae.com:
+
+- Firm Name
+- Two main points of contact for DRA integration including first and last name, direct contact number and email address
+- Planned DRA Submission Type: sFTP / API / Spreadsheet Upload / Direct Entry
+- P360 account username or preferred account name if you don't have P360 access (similar to integrations@yourlawfirm.com)
+- IP Address Ranges (CIDR) that you will be accessing the sFTP site from. Please check your CIDRS for validity at https://ipduh.com/ip/cidr
+- Optional: a 2048-bit SSH key pair to use in lieu of a password
+
+
+> For UAT access, please contact [fannie.support@quandis.com](mailto:fannie.support@quandis.com).
+
 
 # Drag-and-drop Uploads
 
