@@ -17,18 +17,36 @@ Attorneys may integrate with Fannie Mae's Default Reporting Application (DRA) sy
 
 # Getting a user account
 
-If your organization already has a P360 account with Fannie Mae, you should be able to use the same credentials for DRA.  
-If you do not have an existing P360 account, contact the [DRA team](mailto:dra_support@fanniemae.com) at Fannie Mae to have an account provisioned. User names used with P360 accounts will be used with DRA.  If the user account will be used via automation, an account like `uat.integration@lawfirm.com` is recommended.
+Fannie Mae will grant access to user administrator(s), who may then manage your firm's users. 
+For those familiar with Fannie Mae's Technology Manager (from P360 or a similar application), the user provisioning process is the same.
+If a user already has a Technology Manager account, a user administrator may grant that same user access to DRA.
 
-Please send the following information to dra_support@fanniemae.com:
+If your firm does not currently have user administrators with access to Technology Manager, please contact the [DRA team](mailto:dra_support@fanniemae.com) at Fannie Mae to have an account provisioned. 
 
 - Firm Name
 - Two main points of contact for DRA integration including first and last name, direct contact number and email address
-- Planned DRA Submission Type: sFTP / API / Spreadsheet Upload / Direct Entry
-- P360 account username or preferred account name if you don't have P360 access (similar to integrations@yourlawfirm.com)
-- IP Address Ranges (CIDR) that you will be accessing the sFTP site from. Please check your CIDRS for validity at https://ipduh.com/ip/cidr
-- Optional: a 2048-bit SSH key pair to use in lieu of a password
+- Planned DRA Submission Type(s): 
+  - sFTP 
+  - API 
+  - Spreadsheet Upload (via the user interface)
+  - Direct Entry (via the user interface)
 
+# Getting an automation account (including sFTP access)
+
+If your firm intends to submit data via automation (sFTP or API), please send the following information to dra_support@fanniemae.com:
+
+- Firm Name
+- Two main points of contact for DRA integration including first and last name, direct contact number and email address
+- Planned DRA Submission Type(s): 
+  - sFTP 
+  - API 
+  - Spreadsheet Upload (via the user interface)
+  - Direct Entry (via the user interface)
+- A automation user name, such as `integrations@yourlawfirm.com`
+- IF using sFTP:
+  - IP Address Ranges (CIDR) that you will be accessing the sFTP site from. 
+    - Please check your CIDRS for validity at https://ipduh.com/ip/cidr
+  - Recommended: a 2048-bit SSH key pair to use in lieu of a password
 
 > For UAT access, please contact [fannie.support@quandis.com](mailto:fannie.support@quandis.com).
 
