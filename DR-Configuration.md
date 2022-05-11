@@ -31,3 +31,14 @@ The QBO `ObjectSubscription` module is used to tag QBO records with unique keys 
 |-|-|-|
 |Organization|defaultreporting.fnma.com-Provider-|Maps legacy P-codes to Organization records.|
 |Organization|defaultreporting.fnma.com-Mornet-|Maps Fannie Mae Mornet codes to Organization records.|
+|SystemRole|fmsso.fanniemae.com-Role-|Maps Fannie Mae SSO AD Groups to QBO Roles.|
+
+## Single Sign On (SSO)
+
+QBO's SSO module enables single-sign-on via Fannie Mae's SSO platform. When a user is authenticated, the following happens:
+
+- All claims are passed to a statement: `Person/LoginFannieMae`
+- If the user does not exist in the `Person` table, a new `Person` is created
+- If a `SystemRole` has a subscription to `fmsso.fanniemae.com-Role-{Group claim}`, the user is added to that role
+- If an `Organization` has a subscription to the the `defaultreporting.fnma.com-Mornet-{mornetID claim}`, the user is granted access to that organization
+
