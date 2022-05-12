@@ -42,3 +42,15 @@ QBO's SSO module enables single-sign-on via Fannie Mae's SSO platform. When a us
 - If a `SystemRole` has a subscription to `fmsso.fanniemae.com-Role-{Group claim}`, the user is added to that role
 - If an `Organization` has a subscription to the the `mornet.fnma.com-Attorney-{mornetID claim}`, the user is granted access to that organization
 
+# Importing Data
+
+The following templates are used to import data:
+
+|Template|Description|
+|-|-|
+|DR Legacy Event|Imports legacy flat files, applying logic described below.|
+
+## DR Legacy Events
+
+todo: document!
+
