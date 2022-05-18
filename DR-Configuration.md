@@ -38,9 +38,9 @@ The overall patterns include:
 
 |Module|Prefix|Subscription|
 |-|-|-|
-|Organization|defaultreporting.fnma.com-Provider-|Maps legacy P-codes to Organization records.|
-|Organization|defaultreporting.fnma.com-Servicer-|Maps Marketing (or Corporate Family) codes to Organization records.|
-|Organization|defaultreporting.fnma.com-Servicer-|Maps Seller-Servicer codes to Organization records.|
+|Organization|defaultreporting.fnma.com-Provider-{ProviderCode}|Maps legacy P-codes to Organization records.|
+|Organization|defaultreporting.fnma.com-Servicer-{MarketingCode}|Maps Marketing (or Corporate Family) codes to Organization records.|
+|Organization|defaultreporting.fnma.com-Servicer-{SellerServicerID}|Maps Seller-Servicer codes to Organization records.|
 |Organization|mornet.fnma.com-Attorney-|Maps Fannie Mae Mornet codes to Organization records.|
 |SystemRole|fmsso.fanniemae.com-Role-|Maps Fannie Mae SSO AD Groups to QBO Roles.|
 |Foreclosure|defaultreporting.fnma.com-Foreclosure-{ProviderCode}-{Loan}-{Attorney File}|Uniquely identifies a Foreclosure record.|
