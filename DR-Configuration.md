@@ -32,14 +32,15 @@ The QBO `ObjectSubscription` module is used to tag QBO records with unique keys 
 |Single Sign On|The Fannie SSO platform passes a 5 digit `corporateFamilyCode` code as a claim. This is used by `Person/LoginFannie` to map a user to a Servicer Organization record.|
 |Legacy Provider Codes|The `ImportForm/DRLegacyEvents` import statement maps legacy 'Provider codes' to an Organization based on the old provider codes, and are required.|
 |Marketing Codes|The Fannie Mae marketing code (e.g. `JPMOR`) is used to uniquely identify a Servicing Organization, so we don't wind up with 17 version of `JP Morgan`.  Marketing codes are imported via a daily vendor file.|
-|Seller Servicer Codes|_These are optional_. The 9 digit seller servicer codes are imported via a daily vendor file, and are mapped to the Organization with the appropriate Marketing Code. These 9 digit codes are referenced by the Fannie Mae Loan file that QBO ingests on a regular basis. This allows us to map `Loan.ServicerID` and `Loan.AssignedOrganizationID` to the appropriate `Organization` without creating 17 versions of `JP Morgan`.|
+|Seller Servicer Codes|The 9 digit seller servicer codes are imported via a daily vendor file, and are mapped to the Organization with the appropriate Marketing Code. These 9 digit codes are referenced by the Fannie Mae Loan file that QBO ingests on a regular basis. This allows us to map `Loan.ServicerID` and `Loan.AssignedOrganizationID` to the appropriate `Organization` without creating 17 versions of `JP Morgan`.|
 
 The overall patterns include:
 
 |Module|Prefix|Subscription|
 |-|-|-|
 |Organization|defaultreporting.fnma.com-Provider-|Maps legacy P-codes to Organization records.|
-|Organization|defaultreporting.fnma.com-Organization-|Maps Seller-Servicer codes to Organization records.|
+|Organization|defaultreporting.fnma.com-Marketing-|Maps Marketing (or Corporate Family) codes to Organization records.|
+|Organization|defaultreporting.fnma.com-Organiztion-|Maps Seller-Servicer codes to Organization records.|
 |Organization|mornet.fnma.com-Attorney-|Maps Fannie Mae Mornet codes to Organization records.|
 |SystemRole|fmsso.fanniemae.com-Role-|Maps Fannie Mae SSO AD Groups to QBO Roles.|
 |Foreclosure|defaultreporting.fnma.com-Foreclosure-{ProviderCode}-{Loan}-{Attorney File}|Uniquely identifies a Foreclosure record.|
