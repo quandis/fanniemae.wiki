@@ -11,7 +11,7 @@ The following modules are in use by the DRA application:
 |Message|Used for global messages.|
 |Organization|Used to store servicer and attorney organizational information.|
 |Contact|Based table for Organization.|
-|**Template Tabless**|_Dictate the behavior of instance table rows._|
+|**Template Tables**|_Dictate the behavior of instance table rows._|
 |ProcessTemplate|Defines the behavior of a Process.|
 |TaskTemplate|Defines the behavior of a Task.|
 |MessageTemplate|Defines the behavior of a Message.|
@@ -32,7 +32,7 @@ The QBO `ObjectSubscription` module is used to tag QBO records with unique keys 
 |Single Sign On|The Fannie SSO platform passes a 5 digit `corporateFamilyCode` code as a claim. This is used by `Person/LoginFannie` to map a user to a Servicer Organization record.|
 |Legacy Provider Codes|The `ImportForm/DRLegacyEvents` import statement maps legacy 'Provider codes' to an Organization based on the old provider codes, and are required.|
 |Marketing Codes|The Fannie Mae marketing code (e.g. `JPMOR`) is used to uniquely identify a Servicing Organization, so we don't wind up with 17 version of `JP Morgan`.  Marketing codes are imported via a daily vendor file.|
-|Seller Servicer Codes|The 9 digit seller servicer codes are imported via a daily vendor file, and are mapped to the Organization with the appropriate Marketing Code. These 9 digit codes are referenced by the Fannie Mae Loan file that QBO ingests on a regular basis. This allows us to map `Loan.ServicerID` and `Loan.AssignedOrganizationID` to the appropriate `Organization` without creating 17 versions of `JP Morgant`.|
+|Seller Servicer Codes|_These are optional_. The 9 digit seller servicer codes are imported via a daily vendor file, and are mapped to the Organization with the appropriate Marketing Code. These 9 digit codes are referenced by the Fannie Mae Loan file that QBO ingests on a regular basis. This allows us to map `Loan.ServicerID` and `Loan.AssignedOrganizationID` to the appropriate `Organization` without creating 17 versions of `JP Morgan`.|
 
 The overall patterns include:
 
