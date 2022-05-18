@@ -30,6 +30,7 @@ The QBO `ObjectSubscription` module is used to tag QBO records with unique keys 
 |Module|Prefix|Subscription|
 |-|-|-|
 |Organization|defaultreporting.fnma.com-Provider-|Maps legacy P-codes to Organization records.|
+|Organization|defaultreporting.fnma.com-Organization-|Maps Seller-Servicer codes to Organization records.|
 |Organization|mornet.fnma.com-Attorney-|Maps Fannie Mae Mornet codes to Organization records.|
 |SystemRole|fmsso.fanniemae.com-Role-|Maps Fannie Mae SSO AD Groups to QBO Roles.|
 |Foreclosure|defaultreporting.fnma.com-Foreclosure-{ProviderCode}-{Loan}-{Attorney File}|Uniquely identifies a Foreclosure record.|
