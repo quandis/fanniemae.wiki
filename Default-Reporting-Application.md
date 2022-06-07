@@ -310,6 +310,3 @@ The only exception to this is when the same event is being reported multiple tim
 |12345|E2270|D1000|5/1/2022|Other description|5/15/2022|
 
 would result in a Missing Document delay reported with 'Other description', since it occurs last in the import.
-
-
-- Missing Document delay starting 5/1/2022, Reason = Missing
