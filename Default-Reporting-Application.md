@@ -299,7 +299,7 @@ Generally speaking, the order that events appears within an import does not matt
 - File Closed as of 6/1/2022
 - Delay End as of 5/31/2022
 
-the "derived status" of the foreclosure would be closed.
+the "derived status" of the foreclosure would be closed, because 6/1/2022 is a later date than 5/31/2022.
 
 The only exception to this is when the same event is being reported multiple times within 1 file. For example:
 
