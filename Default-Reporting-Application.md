@@ -291,3 +291,25 @@ The user account you use to deliver data (via sFTP, API, or GUI) is bound to an 
 Since DRA knows the user that submitted the files, we know which firm submitted the data.
 Note that each sFTP account gets it's own 'home directory', so different firms cannot see each others data, 
 thus there's no risk of accidentally overwriting data from other users.
+
+## Does the order of events within a file matter?
+
+Generally speaking, the order that events appears within an import does not matter. If you report:
+
+- File Closed as of 6/1/2022
+- Delay End as of 5/31/2022
+
+the "derived status" of the foreclosure would be closed.
+
+The only exception to this is when the same event is being reported multiple times within 1 file. For example:
+
+|InvestorLoanNumberIdenifier|BusinessEventCode|DelayTypeCode|DelayActualStartDate|DelayDetailsText|EventActualDateTime|
+|-|-|-|-|
+|12345|E2260|D1000|5/1/2022|Some description||
+|12345|E2270|D1000|5/1/2022|Some description|5/15/2022|
+|12345|E2270|D1000|5/1/2022|Other description|5/15/2022|
+
+would result in a Missing Document delay reported with 'Other description', since it occurs last in the import.
+
+
+- Missing Document delay starting 5/1/2022, Reason = Missing
