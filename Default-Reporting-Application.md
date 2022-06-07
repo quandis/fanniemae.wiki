@@ -304,7 +304,7 @@ the "derived status" of the foreclosure would be closed.
 The only exception to this is when the same event is being reported multiple times within 1 file. For example:
 
 |InvestorLoanNumberIdenifier|BusinessEventCode|DelayTypeCode|DelayActualStartDate|DelayDetailsText|EventActualDateTime|
-|-|-|-|-|
+|-|-|-|-|-|-|
 |12345|E2260|D1000|5/1/2022|Some description||
 |12345|E2270|D1000|5/1/2022|Some description|5/15/2022|
 |12345|E2270|D1000|5/1/2022|Other description|5/15/2022|
