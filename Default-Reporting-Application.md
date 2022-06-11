@@ -285,11 +285,15 @@ Unique file names are recommended, but not required.  Use any naming scheme that
 You will see your upload file from the DRA Landing Page, and may drill down to see a log of any issues associated with the file.
 If you would like API access to fetch such logging information automatically, contact fannie.support@quandis.com.
 
+After your file is processed, it will disappears from the sFTP site. However, it's still available via the DRA application.
+From Landing Pages > Default Reporting > Import Files tab, you can see a list of all the files you've submitted (via sFTP, UI, or API).
+Drilling down into any of those records provides a link to the original file you provided.
+
 ## How do we identify a firm with the file?
 
 The user account you use to deliver data (via sFTP, API, or GUI) is bound to an Organization (lawfirm). 
 Since DRA knows the user that submitted the files, we know which firm submitted the data.
-Note that each sFTP account gets it's own 'home directory', so different firms cannot see each others data, 
+Note that each sFTP account gets it's own 'home directory', so different firms cannot see each others' data, 
 thus there's no risk of accidentally overwriting data from other users.
 
 ## Does the order of events within a file matter?
