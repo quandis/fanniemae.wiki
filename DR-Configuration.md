@@ -48,6 +48,10 @@ The overall patterns include:
 |ImportFormTemplate|defaultreporting.fnma.com-DelayCode-{DelayCode}|Uniquely identifies Delay tasks for importing.|
 |ImportFormTemplate|defaultreporting.fnma.com-EventCode-{EventCode}|Uniquely identifies Event tasks for importing.|
 
+# Publishing Configuration
+
+To publish configuration data between environments, from any Search panel, select the items to be exported QBO will serialize data to XML, 
+
 ## Single Sign On (SSO)
 
 QBO's SSO module enables single-sign-on via Fannie Mae's SSO platform. When a user is authenticated, the following happens:
