@@ -314,3 +314,25 @@ The only exception to this is when the same event is being reported multiple tim
 |12345|E2270|D1000|5/1/2022|Other description|5/15/2022|
 
 would result in a Missing Document delay reported with 'Other description', since it occurs last in the import.
+
+## We submitted more Events than DRA shows
+
+The Import File panel on Landing Pages > Default Reporting shows a list of data files processed, including the number of Events submitted.
+In some cases, the file submitted may have more rows than the number of Events reported on this panel.
+There are generally two reasons for this discrepancy:
+
+- Reporting the same event for the same loan multiple times in a single file will cause only the last event to be processed.
+
+For example, in this sample:
+
+|InvestorLoanNumberIdenifier|BusinessEventCode|DelayTypeCode|DelayActualStartDate|DelayDetailsText|EventActualDateTime|
+|-|-|-|-|-|-|
+|12345|E2270|D1000|5/1/2022|Some description|5/15/2022|
+|12345|E2270|D1000|5/1/2022|Other description|5/15/2022|
+
+only one event would be reported: E2270 on loan 12345 would be reported with 'Other Description'.
+
+- There may be invalid rows. You can view any such rows from the Import File > Logging panel, selecting Show Failed Items.
+
+![image](https://user-images.githubusercontent.com/1129020/174159021-9cf6e9d0-b656-4d5f-81ee-7d446f9fd412.png)
+
