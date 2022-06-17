@@ -87,19 +87,20 @@ To deliver data to DRA via sFTP, you must:
 Once you've established an sFTP account, you may upload the same DR Legacy Events files to the sFTP site. DR Legacy events files must:
 
 - be an Excel `xlsx` spreadsheet, or delimited text file (.csv or .txt)
-- include the name `Events`
+- include the name `Events` (case sensitive)
 
 Valid file names would include:
 
-- events.xlsx
-- mylawfirm.events.xlsx
-- mylawfirm.events.2022-04-01.csv
+- Events.xlsx
+- mylawfirm.Events.xlsx
+- mylawfirm.Events.2022-04-01.csv
 - LP02-Events_P02.03.1.txt
 
 Invalid file names would include:
 
 - mylawfirm.xlsx (no 'Events' in the file name)
-- mylawfirm.events.xls (not an Excel `.xlsx` format)
+- mylawfirm.events.xls ('Event' is case sensitive)
+- mylawfirm.Events.xls (not an Excel `.xlsx` format)
 
 The DRA system will monitor for such files, and automatically queue them for import, removing them from the sFTP site once they have been queued for import.
 
