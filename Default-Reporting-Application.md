@@ -265,6 +265,16 @@ Content-type: text/plain; charset=UTF-8
 > The `<Content>` and `<Body>` node names don't matter, but the element names inside the `<Body>` nodes must exactly match the legacy specification.
 > Empty or `NULL` values should be included in the XML, as demonstrated in the above example.
 
+## API Responses and Logging
+
+The `api/import/legacyevents` endpoint will respond with an `ImportFileID` confirmation, along these lines:
+
+```xml
+<ImportFileItem xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<ImportFile>{Your file name}</ImportFile>
+	<ImportFileID>2510</ImportFileID>
+</ImportFileItem>
+```
 
 ## Postman Collection
 
