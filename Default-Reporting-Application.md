@@ -347,3 +347,22 @@ only one event would be reported: E2270 on loan 12345 would be reported with 'Ot
 
 ![image](https://user-images.githubusercontent.com/1129020/174159021-9cf6e9d0-b656-4d5f-81ee-7d446f9fd412.png)
 
+## Servicer Information is missing or incorrect
+
+DRA will ignore servicer-related information submitted by an attorney, in favor of servicer information provided by a Fannie Mae data feed.
+Thus, if an attorney submits the following fields, they will be tracked inside an event, but **ignored from the Loan Summary page**:
+
+- Servicer Code
+- Servicer Name
+- Servicer Loan Number Identifier
+- Investor Servicer Identifier
+- Property Address ANSI State Code
+- Property Address ANSI County Code
+- Property Country ISO Code
+- Property Primary Residence Indicator
+
+Note that Fannie Mae does not currently populate Property Address; addresses will appear as "No Address Specified for 4012573844"
+
+## The Import Files panel does not include all my firm's files
+
+If you submit "empty" files, they will not appear on the Import Files panel of the DRA Landing Page.  Any empty file is any file with no `Event` rows.
