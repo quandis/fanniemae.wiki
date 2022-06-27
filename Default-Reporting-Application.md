@@ -296,7 +296,7 @@ Unique file names are recommended, but not required.  Use any naming scheme that
 You will see your upload file from the DRA Landing Page, and may drill down to see a log of any issues associated with the file.
 If you would like API access to fetch such logging information automatically, contact fannie.support@quandis.com.
 
-After your file is processed, it will disappears from the sFTP site. However, it's still available via the DRA application.
+After your file is processed, it will disappear from the sFTP site. However, it's still available via the DRA application.
 From Landing Pages > Default Reporting > Import Files tab, you can see a list of all the files you've submitted (via sFTP, UI, or API).
 Drilling down into any of those records provides a link to the original file you provided.
 
