@@ -132,6 +132,7 @@ POST https://uatfannie.quandis.io/api/import/legacyevents?PreTransform_FileName=
 Content-type: text/plain; charset=UTF-8
 
 EVENT,P001749,E0130,Foreclosure Referral Package received by Attorney,SS00005,P002886,Nationstar Mortgage LLC,660790361,2022-01-18T10:34:54,2022-01-18T10:34:54,2022-01-18T10:34:54,FA52853117,FIRMWARE,,,,,P000001,Fannie Mae,1665557617,,,,,,,,,,FL,,,,,,,,,,,,,,,,,,,,,,,P001749,22-003316,Judicial,Unknown,,,,,,,,,,,,Active,,,,,, ,, ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Acme and Sons, PLLC"
+EVENT,P001749,E0290,Bankruptcy Referral Package received by Attorney,SS00005,P002886,Nationstar Mortgage LLC,660790361,2022-01-19T10:34:54,2022-01-18T10:34:54,2022-01-18T10:34:54,FA52853117,FIRMWARE,,,,,P000001,Fannie Mae,4005557721,,,,,,,,,,FL,,,,,,,,,,,,,,,,,,,,,,,P001749,22-003316,Judicial,Unknown,,,,,,,,,,,,Active,,,,,, ,, ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"Acme and Sons, PLLC"
 ```
 
 > The full legacy file format is supported, but the `HEADER` and `FOOTER` rows are now optional. This example skips those rows for brevity.
@@ -258,6 +259,9 @@ Content-type: text/plain; charset=UTF-8
         <AssignedBKAttorneyName>Acme Law</AssignedBKAttorneyName>
         <DocumentTypeCode/>
     </Body>
+    <!-- Add additional Body nodes to the Content for each event you wish to send. -->
+    <Body>...</Body>
+    <Body>...</Body>
 </Content>
 ```
 
