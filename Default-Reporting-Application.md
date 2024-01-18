@@ -280,6 +280,16 @@ The `api/import/legacyevents` endpoint will respond with an `ImportFileID` confi
 </ImportFileItem>
 ```
 
+You can retrieve logging information about an `ImportFile` as follows:
+
+```
+/api/importlog/search?Output=Xml&ImportFileID={your ImportFileID returned by the submission above}
+/api/importlog/search?Output=Xml&ImportFileID={ImportFileID}&SqlFilters=Failed
+```
+
+The `SqlFilters=Failed` filters out the results to include only failed rows.
+
+
 ## Postman Collection
 
 To test API integration via Postman, take a [look at our sample](https://github.com/quandis/fanniemae/blob/main/postman.dra.json).
